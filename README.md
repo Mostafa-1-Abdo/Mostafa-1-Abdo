@@ -1,6 +1,6 @@
 # Mostafa Abdo
 
-Computer & Automatic Control Engineering Student | Aspiring Full-Stack .NET Developer
+Software Engineer | .NET & Machine Learning
 
 ---
 
