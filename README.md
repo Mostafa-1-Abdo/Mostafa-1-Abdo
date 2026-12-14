@@ -5,7 +5,9 @@ Software Engineer | .NET & Machine Learning
 ---
 
 ## About Me
-I am a second-year Computer & Automatic Control Engineering student. I built a strong foundation in programming using C++ and object-oriented programming, and I am now moving on to C# to pursue full-stack .NET development.<br><br>I am looking for internship opportunities where I can apply what I’ve learned and gain real-world experience.
+Software Engineer working primarily with .NET on the backend, while also building and integrating Machine Learning models into software applications.
+
+I build structured, maintainable backend systems using C#, .NET, and SQL Server, with a strong focus on OOP architecture and clean database design. Alongside that, I work with Python to develop Machine Learning and Deep Learning models that bring data-driven features directly into web and enterprise applications.
 
 ---
 
