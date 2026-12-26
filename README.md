@@ -7,8 +7,11 @@
 
 ## About Me
 
-Software Engineer working primarily with .NET on the backend, while also building and integrating Machine Learning models into software applications.
-I build structured, maintainable backend systems using C#, .NET, and SQL Server, with a strong focus on OOP architecture and clean database design. Alongside that, I work with Python to develop Machine Learning and Deep Learning models that bring data-driven features directly into web and enterprise applications.
+I focus on .NET backend development and applied machine learning, combining software engineering fundamentals with data-driven problem solving.
+
+- Build maintainable applications with C#, .NET, SQL Server, and object-oriented design.
+- Develop machine learning and deep learning models with Python and integrate them into software applications.
+- Practice algorithms, data structures, database design, and problem solving through hands-on projects.
 
 ---
 
@@ -25,6 +28,18 @@ I build structured, maintainable backend systems using C#, .NET, and SQL Server,
 **Core & Tools**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Git](https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## Selected Repositories
+
+| Repository | Focus |
+| :--- | :--- |
+| [DVLD System](https://github.com/Mostafa-1-Abdo/dvld-system) | Windows Forms and SQL Server management system using a three-tier architecture (in progress). |
+| [Bank Management System](https://github.com/Mostafa-1-Abdo/bank-system) | C++ console application applying OOP to banking operations, user permissions, and currency exchange. |
+| [Programming Advices Roadmap](https://github.com/Mostafa-1-Abdo/programming-advices-roadmap) | Practical implementations in C++, C#, SQL, algorithms, data structures, and database connectivity. |
+| [HackerRank Solutions](https://github.com/Mostafa-1-Abdo/hackerrank-solutions) | Problem-solving and Python practice. |
+| [100 Pandas Puzzles](https://github.com/Mostafa-1-Abdo/100-pandas-puzzles) | Personal practice notebook for the community-created pandas exercises (in progress). |
 
 ---
 
