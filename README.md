@@ -7,8 +7,7 @@
 
 ## About Me
 
-Software Engineer working primarily with .NET on the backend, while also building and integrating Machine Learning models into software applications.
-I build structured, maintainable backend systems using C#, .NET, and SQL Server, with a strong focus on OOP architecture and clean database design. Alongside that, I work with Python to develop Machine Learning and Deep Learning models that bring data-driven features directly into web and enterprise applications.
+I focus on .NET backend development and applied machine learning. My work spans C# desktop applications, relational database design, and end-to-end machine learning systems in Python, from model training and evaluation to API integration and deployment.
 
 ---
 
